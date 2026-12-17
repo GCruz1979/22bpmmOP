@@ -320,10 +320,10 @@ const CONFIG = {
     "Procurados capturados", "Armas apreendidas", "Drogas apreendidas (porções)",
     "Veículos abordados", "Veículos fiscalizados", "Veículos recolhidos",
     "Motocicletas abordadas", "Motocicletas fiscalizadas", "Motocicletas recolhidas",
-    "Veículos recuperados", "Ocorrência conduzida do EP"
+    "Veículos recuperados", "Ocorrência conduzida ao DP"
   ],
   // Perguntas que mudaram de nome (nome antigo: nome novo).
-  RENOMEAR: { "Foragidos capturados": "Procurados capturados", "Motos abordadas": "Motocicletas abordadas" },
+  RENOMEAR: { "Foragidos capturados": "Procurados capturados", "Motos abordadas": "Motocicletas abordadas", "Ocorrência conduzida do EP": "Ocorrência conduzida ao DP" },
   // Números que aparecem na capa, ao lado dos brasões, em telas largas (computador, TV).
   DESTAQUES: ["Prisões em flagrante", "Procurados capturados", "Armas apreendidas", "Drogas apreendidas (porções)", "Veículos recuperados"],
   // Documento restrito por OPM (abre só para quem tiver permissão no Google Drive).
@@ -686,7 +686,7 @@ function exemplo(){
   const ind = CONFIG.INDICADORES_ORDEM;
   const peso = { "Pessoas abordadas":14, "Prisões em flagrante":.5, "Atos infracionais":.15, "Procurados capturados":.2, "Armas apreendidas":.15,
     "Drogas apreendidas (porções)":6, "Veículos abordados":7, "Veículos fiscalizados":8, "Veículos recolhidos":.6, "Motocicletas abordadas":6,
-    "Motocicletas fiscalizadas":7, "Motocicletas recolhidas":.7, "Veículos recuperados":.3, "Ocorrência conduzida do EP":.4 };
+    "Motocicletas fiscalizadas":7, "Motocicletas recolhidas":.7, "Veículos recuperados":.3, "Ocorrência conduzida ao DP":.4 };
   let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const hoje = new Date(); hoje.setHours(9,0,0,0);
   const linhas = [["Carimbo de data/hora","Força", ...ind]];
